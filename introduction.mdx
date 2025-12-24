@@ -1,0 +1,113 @@
+---
+title: Introduction to Spinsci
+description: Discover Spinsci, your default documentation space for organizing and managing all project documentation with ease.
+---
+
+## Overview
+
+Spinsci provides a centralized documentation space where you organize, manage, and collaborate on all your project documentation. You create structured pages, embed interactive components, and maintain version history effortlessly. Access your dashboard at `https://dashboard.example.com` to get started immediately.
+
+Spinsci supports MDX for rich content, including code examples, diagrams, and custom components. You scale your docs as your project grows without technical hurdles.
+
+## Key Features
+
+Spinsci delivers powerful tools to streamline your documentation workflow.
+
+<Columns cols={3}>
+  <Card title="Interactive Components" icon="components" href="#features">
+    Use components like `<Callout>`, `<Steps>`, and `<Tabs>` to create engaging docs. Build tutorials and guides that users interact with directly.
+  </Card>
+  <Card title="Version Control" icon="git-branch" href="#versioning">
+    Track changes with built-in versioning. Roll back edits and collaborate via pull requests seamlessly.
+  </Card>
+  <Card title="Custom Branding" icon="palette" href="#branding">
+    Apply your brand colors, like `#3B82F6`, and logos. Match your docs to your product's visual identity.
+  </Card>
+</Columns>
+
+## Why Choose Spinsci
+
+You choose Spinsci for its simplicity and power. Unlike static Markdown sites, Spinsci renders dynamic MDX with zero configuration. You focus on content while it handles hosting, SEO, and search.
+
+<Callout kind="tip">
+  Spinsci integrates with GitHub for seamless workflows. Push changes to your repo, and docs update automatically.
+</Callout>
+
+## Quick Start
+
+Follow these steps to set up your first Spinsci documentation space.
+
+<Steps>
+  <Step title="Create Account" icon="user-plus">
+    Visit `https://dashboard.example.com/signup` and sign up with your email or GitHub account.
+  </Step>
+  <Step title="New Space" icon="plus">
+    Click "New Documentation Space" and name it for your project, like "MyApp Docs".
+  </Step>
+  <Step title="Add Pages" icon="file-text">
+    Create your first page using the MDX editor. Start with frontmatter and H2 headings.
+  </Step>
+  <Step title="Publish" icon="globe">
+    Preview and publish. Share the live URL with your team.
+  </Step>
+</Steps>
+
+<CodeGroup tabs="JavaScript,Python">
+  ```javascript
+  // Example: Fetch your docs API
+  const response = await fetch('https://api.example.com/docs/spinsci', {
+    headers: { Authorization: `Bearer ${YOUR_API_KEY}` }
+  });
+  const docs = await response.json();
+  console.log(docs);
+  ```
+  ```python
+  # Example: Fetch your docs API
+  import requests
+  response = requests.get(
+      'https://api.example.com/docs/spinsci',
+      headers={'Authorization': f'Bearer {YOUR_API_KEY}'}
+  )
+  docs = response.json()
+  print(docs)
+  ```
+</CodeGroup>
+
+## Quick Navigation
+
+Jump to key sections to explore more.
+
+<Columns cols={2}>
+  <Card title="Get Started" icon="rocket" href="/quickstart">
+    Follow the quickstart guide for hands-on setup.
+  </Card>
+  <Card title="Authentication" icon="shield" href="/authentication">
+    Secure your docs with API keys and auth flows.
+  </Card>
+  <Card title="Configuration" icon="settings" href="/configuration">
+    Customize your space with advanced options.
+  </Card>
+  <Card title="Changelog" icon="git-commit" href="/changelog">
+    See recent updates and improvements.
+  </Card>
+</Columns>
+
+## Brand Guidelines
+
+Maintain consistency with Spinsci's brand color `#3B82F6`. Use it for accents, buttons, and links.
+
+```css
+:root {
+  --brand-primary: #3B82F6;
+  --brand-text: #1E293B;
+}
+
+.button {
+  background-color: var(--brand-primary);
+  color: white;
+}
+```
+
+<Callout kind="info">
+  Customize further in your space settings at `https://dashboard.example.com/settings/branding`.
+</Callout>

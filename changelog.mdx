@@ -1,0 +1,114 @@
+---
+title: Changelog
+description: Track the latest updates and improvements to Spinsci, including recent releases and fixes.
+---
+
+## Recent Updates
+
+Stay informed about Spinsci's evolution. You receive new features, performance enhancements, and critical bug fixes through automatic updates in your dashboard at `https://dashboard.example.com`.
+
+<Callout kind="info">
+  Check the [GitHub releases page](https://github.com/spinsci/releases) for full release notes, download assets, and contributor credits.
+</Callout>
+
+<Update label="2024-10-15" description="v1.2.0" tags={["feature", "improvement"]}>
+
+## New Features
+
+- Added real-time collaboration for shared documentation spaces, allowing multiple users to edit simultaneously.
+- Introduced version history with diff views, so you can compare changes and restore previous versions easily.
+
+## Improvements
+
+- Enhanced search functionality with fuzzy matching and full-text indexing for faster results across all your docs.
+- Optimized rendering performance, reducing load times by `>30%` for large documentation sites.
+
+## Bug Fixes
+
+- Fixed markdown parsing issues with nested lists and code blocks.
+- Resolved authentication token refresh errors during long editing sessions.
+
+</Update>
+
+<Update label="2024-09-20" description="v1.1.0" tags={["feature", "bugfix"]}>
+
+## New Features
+
+- Integrated custom themes and CSS variables, using your brand color `#3B82F6` for personalized docs.
+- Added export options to PDF, HTML, and Markdown archives directly from the editor.
+
+## Bug Fixes
+
+- Corrected sidebar navigation glitches on mobile devices.
+- Patched security vulnerability in webhook endpoints (CVE-2024-XXXX).
+
+## Improvements
+
+- Streamlined onboarding with interactive tutorials for new projects.
+
+</Update>
+
+<Update label="2024-08-10" description="v1.0.0" tags={["feature", "breaking"]}>
+
+## Initial Release
+
+- Core documentation editor with MDX support and live preview.
+- Project organization using spaces, folders, and tagging systems.
+- API integration for embedding docs via `https://api.example.com/docs/{spaceId}`.
+
+## Breaking Changes
+
+- Updated authentication to use JWT tokens instead of session cookies. Migrate your integrations using the new `{API_KEY}` format.
+
+</Update>
+
+## Upgrade Instructions
+
+Follow these steps to update Spinsci to the latest version.
+
+<Steps>
+  <Step title="Backup Your Data" icon="database">
+
+    Export your spaces:
+
+````bash
+curl -H "Authorization: Bearer YOUR_API_KEY" \
+  https://api.example.com/spaces/{spaceId}/export
+````
+
+  </Step>
+  <Step title="Run Update" icon="download">
+
+    Use the CLI:
+
+````bash
+spinsci update --version latest
+````
+
+  </Step>
+  <Step title="Verify" icon="check-circle">
+
+    Check your dashboard at `https://dashboard.example.com` and test editing a doc.
+
+  </Step>
+</Steps>
+
+## Upcoming Changes
+
+<Callout kind="tip">
+  Preview v1.3.0 (ETA: November 2024): AI-assisted content generation and advanced analytics. Watch this space or subscribe to updates via `https://dashboard.example.com/notifications`.
+</Callout>
+
+## Quick Links
+
+<Columns cols={3}>
+  <Card title="Introduction" icon="book-open" href="/introduction">
+    Get started with Spinsci fundamentals.
+  </Card>
+  <Card title="Quickstart" icon="rocket" href="/quickstart">
+    Set up your first documentation space.
+  </Card>
+  <Card title="Authentication" icon="shield" href="/authentication">
+    Secure your API and dashboard access.
+  </Card>
+</Columns>

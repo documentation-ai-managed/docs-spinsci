@@ -1,0 +1,131 @@
+---
+title: Getting Started with Spinsci
+description: Set up your Spinsci account and create your first documentation space in just a few minutes.
+---
+
+## Prerequisites
+
+Before you begin, ensure you have:
+
+<Callout kind="info">
+
+- A modern web browser like Chrome, Firefox, or Safari
+- An email address for account verification
+- Optional: GitHub account for advanced integrations
+
+</Callout>
+
+Spinsci works seamlessly across all major platforms without additional software installation.
+
+## Sign Up and Log In
+
+Create your Spinsci account in under a minute.
+
+<Steps>
+  <Step title="Visit Spinsci" icon="globe">
+    Open your browser and navigate to `https://app.spinsci.com`.
+  </Step>
+  <Step title="Register" icon="user-plus">
+    Click **Sign Up** and enter your email, name, and password. Verify your email via the confirmation link sent to your inbox.
+  </Step>
+  <Step title="Log In" icon="log-in">
+    Return to the login page and enter your credentials. You'll land on the dashboard.
+  </Step>
+</Steps>
+
+<Callout kind="tip">
+  Use a strong password or enable two-factor authentication (2FA) immediately after login for added security.
+</Callout>
+
+## Create Your First Documentation Space
+
+Organize your docs by creating a dedicated space.
+
+<Steps>
+  <Step title="New Space" icon="plus">
+    From the dashboard, click **New Space** in the top-right corner.
+  </Step>
+  <Step title="Configure" icon="settings">
+    Enter a name like `My Project Docs`, select visibility (`Public` or `Private`), and add a description.
+  </Step>
+  <Step title="Publish" icon="save">
+    Click **Create Space**. You'll see your new space listed with a default welcome page.
+  </Step>
+</Steps>
+
+## Upload Your First Document
+
+Add content to your space using multiple methods.
+
+<Tabs>
+  <Tab title="Drag & Drop" icon="upload">
+    Open your space, then drag any file (Markdown, PDF, image) directly onto the editor area. Spinsci auto-processes and indexes it.
+  </Tab>
+  <Tab title="File Picker" icon="folder">
+    Click **Upload** > **Choose Files**. Select documents from your computer. Supports `.mdx`, `.md`, `.pdf`, up to `50MB`.
+  </Tab>
+  <Tab title="GitHub Sync" icon="github">
+    Connect your repo via **Integrations** > **GitHub**. Push changes to auto-sync docs.
+  </Tab>
+</Tabs>
+
+Here's a sample MDX document you can upload:
+
+<CodeGroup tabs="MDX,Markdown">
+  ```mdx
+---
+title: My First Doc
+description: Welcome to Spinsci.
+---
+
+## Hello World
+
+This is your first document!
+  ```
+  ```markdown
+# My First Doc
+
+Welcome to Spinsci.
+
+## Hello World
+
+This is your first document!
+  ```
+</CodeGroup>
+
+## Interface Tour
+
+Familiarize yourself with key areas.
+
+<Columns cols={3}>
+  <Card title="Sidebar" icon="menu" href="#sidebar">
+    Access spaces, search docs, and manage settings.
+  </Card>
+  <Card title="Editor" icon="edit-3" href="#editor">
+    Write, preview, and collaborate on MDX content in real-time.
+  </Card>
+  <Card title="Preview" icon="eye" href="#preview">
+    Live rendering with components, syntax highlighting, and theming.
+  </Card>
+</Columns>
+
+<Expandable title="Advanced Navigation" default-open="false">
+
+- **Search Bar**: Global search across all spaces (`Ctrl+K` shortcut)
+- **Versions**: Track changes with Git-like history
+- **Sharing**: Generate public links or embed codes
+
+</Expandable>
+
+## Next Steps
+
+<Columns cols={2}>
+  <Card title="Customize Your Space" icon="palette" href="/configuration">
+    Explore themes, custom domains, and SEO settings.
+  </Card>
+  <Card title="Collaborate" icon="users" href="/authentication">
+    Invite team members and set permissions.
+  </Card>
+</Columns>
+
+You're now ready to build your documentation! For more, check the full [docs](/introduction).

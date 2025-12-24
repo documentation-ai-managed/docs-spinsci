@@ -1,0 +1,117 @@
+---
+title: Spinsci Features
+description: Explore the core capabilities of Spinsci to organize, collaborate on, and manage your project documentation effectively.
+---
+
+## Overview
+
+Spinsci provides powerful tools to streamline your documentation workflow. You organize content into intuitive folder structures, collaborate seamlessly with teams, track changes through version history, and locate information quickly with advanced search features. These capabilities ensure your project docs stay current and accessible.
+
+<Columns cols={2}>
+  <Card title="Organize with Folders" icon="folder" href="#document-organization">
+    Structure your docs hierarchically for easy navigation.
+  </Card>
+  <Card title="Collaborate Effectively" icon="users" href="#collaboration">
+    Share, comment, and co-edit in real time.
+  </Card>
+</Columns>
+
+<Columns cols={2}>
+  <Card title="Version History" icon="git-branch" href="#version-history">
+    Track and revert changes effortlessly.
+  </Card>
+  <Card title="Search and Filter" icon="search" href="#search-filtering">
+    Find content instantly across your workspace.
+  </Card>
+</Columns>
+
+## Document Organization and Folders
+
+You create folders to group related documents, mimicking your project's structure. This keeps everything tidy, whether managing API references, user guides, or release notes.
+
+<Steps>
+  <Step title="Create a Folder" icon="plus">
+    Navigate to your workspace root. Click the `{New Folder}` button and enter a name like `API Reference`.
+  </Step>
+  <Step title="Move Documents" icon="move">
+    Drag and drop files into folders, or use the `{Move}` option in the document menu.
+  </Step>
+  <Step title="Nest Folders" icon="folder-plus">
+    Right-click a folder and select `{New Subfolder}` to build deeper hierarchies.
+  </Step>
+</Steps>
+
+```mermaid
+graph TD
+    A[Workspace Root] --> B[Docs]
+    A --> C[API]
+    B --> D[Guides]
+    B --> E[Tutorials]
+    C --> F[Endpoints]
+    C --> G[Auth]
+```
+
+<Callout kind="tip">
+  Use descriptive names like `v2.0-release-notes` for folders to aid quick identification.
+</Callout>
+
+## Collaboration and Sharing Tools
+
+Invite team members and control access levels. You share links with view-only permissions or enable full editing.
+
+<Tabs>
+  <Tab title="Team Invite" icon="mail">
+    Go to `{Workspace Settings}` > `{Members}`. Enter emails and assign roles: Admin, Editor, Viewer.
+  </Tab>
+  <Tab title="Public Sharing" icon="share-2">
+    Select a document, click `{Share}`. Generate a link with expiration or password protection.
+  </Tab>
+  <Tab title="Real-time Comments" icon="message-circle">
+    Highlight text and add comments. `@mention` teammates for notifications.
+  </Tab>
+</Tabs>
+
+For programmatic access, use the Spinsci API:
+
+<CodeGroup tabs="JavaScript,Python">
+  ```javascript
+  const spinsci = require('spinsci-sdk');
+  const client = new spinsci.Client({ apiKey: 'YOUR_API_KEY' });
+  await client.folders.share('folder-123', { userId: 'user-456', role: 'editor' });
+  ```
+  ```python
+  import spinsci
+  client = spinsci.Client(api_key='YOUR_API_KEY')
+  client.folders.share(folder_id='folder-123', user_id='user-456', role='editor')
+  ```
+</CodeGroup>
+
+## Version History and Editing
+
+Every edit creates a snapshot. You review changes, compare versions, and restore previous states.
+
+<Expandable title="View and Restore Versions" default-open="true">
+  Open a document and click `{History}`. Select a version to preview diffs side-by-side. Click `{Restore}` to revert.
+</Expandable>
+
+<Expandable title="Advanced Editing Features">
+  Use `{Track Changes}` mode for collaborative reviews. Merge conflicts resolve automatically in most cases.
+</Expandable>
+
+## Search and Filtering Options
+
+Search across all documents with full-text indexing. Filter by folder, tag, or author.
+
+| Filter Type | Description | Example |
+|-------------|-------------|---------|
+| Full Text | Matches keywords in content | `OAuth flow` |
+| Folder | Limits to specific paths | `path:API/*` |
+| Tags | Filters by labels | `tag:internal` |
+| Date Range | Recent changes only | `modified:>2024-01-01` |
+| Author | Content by user | `author:alice@team.com` |
+
+<Callout kind="info">
+  Combine filters like `OAuth path:API tag:draft` for precise results. Pro tip: Use keyboard shortcut `{Ctrl+K}` to open search instantly.
+</Callout>
+
+These features empower you to maintain professional documentation at scale. Start by organizing your first folder today.
